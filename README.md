@@ -8,11 +8,11 @@ títulos con el TMDB de Kino (búsqueda, tendencias, géneros) y pide los enlace
 
 ## Instalar
 
-En Kino: **Plugins ▸ Agregar un plugin ▸ Kino**, y pega la dirección de este repositorio. Requiere Kino 0.9.55 o posterior.
+En Kino: **Plugins ▸ Agregar plugins ▸ +** (en la TV, **Ajustes ▸ Plugins ▸ +**), y pega la dirección de este repositorio. Requiere Kino 0.9.55 o posterior.
 
 ## Qué trae
 
-- **Sección PlavioHD** con Inicio, Películas y Series: tendencias, en cartelera, populares, mejor valoradas y géneros.
+- **Pantalla propia** con Inicio, Películas y Series: tendencias, en cartelera, populares, mejor valoradas y géneros.
 - **Búsqueda** de películas y series, y fichas con episodios.
 - **En vivo**: deportes en vivo, fútbol, críquet y TV deportiva 24/7, con la competición en el título. Solo aparecen los catálogos que el addon declara en su manifiesto; desde finales de octubre no declara ninguno, así que la pestaña queda vacía hasta que vuelva.
 - **Fuentes** del addon: HDHub, MovieBox, 9xflix, Vidy, Cinezo, Vidzee y VixSrc (ajuste **Fuentes de video**). El plugin
